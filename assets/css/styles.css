@@ -15,6 +15,9 @@
     --c-band: #D2341F;        /* okuma şeridi */
     --c-on-band: #FFFFFF;
     --c-block: #17326E;       /* kobalt düzlem */
+    --ice-1: #14264D;         /* kar tanesi: gölgede, ışıkta, parıltıda */
+    --ice-2: #35599F;
+    --ice-3: #A9C2EC;
 
     --bg: var(--c-white);
     --bg-2: var(--c-tint);
@@ -24,7 +27,6 @@
     --accent: var(--c-red);
     --line: color-mix(in srgb, var(--fg) 22%, transparent);
     --dot: var(--fg);
-    --dot-loose: color-mix(in srgb, var(--fg) 46%, var(--bg));
 
     --font: "Gentium Book Plus", "Gentium Plus", Gentium, "Charis SIL", Georgia, serif;
 
@@ -46,6 +48,9 @@
         --c-red: #FF8069;
         --c-band: #DB3C26;
         --c-block: #1B3777;
+        --ice-1: #7F9BD6;
+        --ice-2: #D3E0F7;
+        --ice-3: #FFFFFF;
         color-scheme: dark;
     }
 }
@@ -58,6 +63,9 @@
     --c-red: #FF8069;
     --c-band: #DB3C26;
     --c-block: #1B3777;
+    --ice-1: #7F9BD6;
+    --ice-2: #D3E0F7;
+    --ice-3: #FFFFFF;
     color-scheme: dark;
 }
 
@@ -233,8 +241,12 @@ a:hover { color: var(--accent); text-decoration-color: currentColor; }
     height: min(calc(100svh - var(--nav-h)), 580px);
     min-height: 440px;
 }
-.field { grid-area: 1 / 5 / 2 / -1; width: 100%; height: 100%; min-height: 0; touch-action: pan-y; }
-html:not(.js) .field { background: var(--dot); -webkit-mask: url("../img/kar-tanesi.svg") center / auto 88% no-repeat; mask: url("../img/kar-tanesi.svg") center / auto 88% no-repeat; }
+.hero { position: relative; }
+/* Tuval ekranın bütün enini kaplar; tanenin yeri .field-room (betik ekler) */
+.field { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.field-room { grid-area: 1 / 5 / 2 / -1; min-height: 0; }
+.hero-text, .field-room, .field-toggle { position: relative; }
+html:not(.js) .field { position: static; grid-area: 1 / 5 / 2 / -1; min-height: 0; background: var(--dot); -webkit-mask: url("../img/kar-tanesi.svg") center / auto 88% no-repeat; mask: url("../img/kar-tanesi.svg") center / auto 88% no-repeat; }
 
 .hero-text { grid-area: 1 / 1 / 2 / 5; align-self: end; padding-bottom: clamp(40px, 6vw, 88px); color: var(--fg-2); }
 .hero-text p { line-height: 1.4; }
@@ -266,7 +278,7 @@ html:not(.js) .field { background: var(--dot); -webkit-mask: url("../img/kar-tan
 
 @media (max-width: 860px) {
     .hero-inner { height: auto; min-height: 0; grid-template-rows: min(76vw, 42svh) auto; }
-    .field, .field-toggle { grid-area: 1 / 1 / 2 / -1; }
+    .field-room, .field-toggle, html:not(.js) .field { grid-area: 1 / 1 / 2 / -1; }
     .hero-text { grid-area: 2 / 1 / 3 / -1; padding-block: 26px 8px; }
 }
 
