@@ -2,10 +2,46 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://orhancinici.github.io/</loc>
-        <lastmod>2026-10-08</lastmod>
+        <lastmod>2026-12-22</lastmod>
     </url>
     <url>
-        <loc>https://orhancinici.github.io/writings.html</loc>
-        <lastmod>2026-10-08</lastmod>
+        <loc>https://orhancinici.github.io/en/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://orhancinici.github.io/calismalar/doktora-tezi.html</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://orhancinici.github.io/calismalar/tubitak-3005.html</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://orhancinici.github.io/calismalar/ulema-nufus-sayimi.html</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://orhancinici.github.io/calismalar/buyuk-dil-modelleri.html</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://orhancinici.github.io/calismalar/turkiyede-hadis-calismalari.html</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://orhancinici.github.io/calismalar/hadis-literaturu.html</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://orhancinici.github.io/calismalar/geohadith.html</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://orhancinici.github.io/calismalar/misir-haritasi.html</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://orhancinici.github.io/calismalar/ravi.html</loc>
+        <lastmod>2026-12-22</lastmod>
     </url>
 </urlset>

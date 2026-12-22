@@ -1,3 +1,5 @@
+# Bütün arama motorlarına ve yapay zekâ botlarına açık
+# (Googlebot, Bingbot, OAI-SearchBot, GPTBot, Claude-SearchBot, ClaudeBot, PerplexityBot dahil).
 User-agent: *
 Allow: /
 

@@ -1,0 +1,30 @@
+# Orhan Çinici
+
+> Dr. Orhan Çinici, Kırşehir Ahi Evran Üniversitesi İlahiyat Fakültesi Hadis Anabilim Dalı'nda araştırma görevlisi. Hadis tarihi, ricâl ve tabakât literatürü, Fâtımîler dönemi Mısır'ı ve dijital beşerî bilimler üzerine çalışır.
+>
+> Dr. Orhan Çinici is a research assistant (PhD) in the Department of Hadith, Faculty of Theology, Kırşehir Ahi Evran University, Türkiye, working on the history of hadith, rijāl and ṭabaqāt literature, Fatimid Egypt and digital humanities.
+
+- ORCID: https://orcid.org/0000-0003-0698-3901
+- Google Scholar: https://scholar.google.com/citations?user=kmyKpKgAAAAJ
+- Web: https://orhancinici.github.io/ (Türkçe), https://orhancinici.github.io/en/ (English)
+
+## Doktora tezi / PhD thesis
+
+- [Mısır’da Hadis Çalışmaları (Fâtımîler Dönemi)](https://orhancinici.github.io/calismalar/doktora-tezi.html): Hadith Studies in Egypt (The Fatimid Period). İstanbul Üniversitesi, 2025. Danışman: Doç. Dr. Seyit Ali Güşen. YÖK Tez No 1012362. Türkçe ve İngilizce özet.
+
+## Makaleler / Articles
+
+- [Hadis Tarihi Araştırmalarında Yeni Bir Demografik Yaklaşım: Ulema Nüfus Sayım Modeli](https://orhancinici.github.io/calismalar/ulema-nufus-sayimi.html): Hitit İlahiyat Dergisi 25/1 (2026), 454-478. DOI 10.14395/hid.1873098. Doğum ve vefat tarihlerini birlikte değerlendirerek belli bir yılda hayatta olan âlimleri tespit eden model; örnek veri seti 300-600/912-1204 yılları Mısır'ından 1.413 âlim. EN: A New Demographic Approach to Hadith History Research: The Ulema Census Model.
+- [Hadis Araştırmalarında Büyük Dil Modelleri (LLM): Teorik Çerçeve, Sınırlar ve Yapay Zekâ Destekli Yapılandırılmış Veri İnşası](https://orhancinici.github.io/calismalar/buyuk-dil-modelleri.html): Mevzu – Sosyal Bilimler Dergisi 16 (2026), 299-326. DOI 10.56720/msbd.2026.s16.326. Büyük dil modellerinin hadis alanında denetlenebilir bir araç olarak kullanımı; 271 âlim ve 21 değişkenlik ricâl veri kümesi. EN: Large Language Models (LLMs) in Hadith Research.
+- [Türkiye’de Hadis Çalışmaları: 2010-2023 Dönemi Basılı Yayınların Analizi ve Değerlendirmesi](https://orhancinici.github.io/calismalar/turkiyede-hadis-calismalari.html): Ali Sever ile. Ahi İlahiyat Dergisi 3 (2024), 1-16. EN: Hadith Studies in Türkiye: Analysis and Evaluation of Printed Publications from 2010 to 2023.
+
+## Araştırma projesi / Research project
+
+- [Mısır Bölgesi Hadis Araştırmaları (Fâtımîler Dönemi 358/969–567/1171): Bir Yöntem Denemesi](https://orhancinici.github.io/calismalar/tubitak-3005.html): TÜBİTAK 3005, 2024-2026, tamamlandı. Fâtımîler dönemi Mısır'ında hadis tarihini coğrafi bilgi sistemleri, sosyal ağ analizi ve istatistikle inceler.
+
+## Dijital projeler / Digital projects
+
+- [Hadis Literatürü Veritabanı](https://orhancinici.github.io/calismalar/hadis-literaturu.html): Hadith Literature Database. https://hadisliteraturu.com. Hadis alanındaki kitap, tez, bildiri ve ansiklopedi maddelerinin açık kataloğu. Ali Sever ile.
+- [İslam Coğrafyası Âlimler Ağı (GeoHadith)](https://orhancinici.github.io/calismalar/geohadith.html): https://geohadith.org. Hadis âlimlerini bölge ve dönem bazında haritalayan dijital atlas. EN: A digital atlas of hadith scholars across the Islamic world.
+- [Fâtımîler Dönemi Mısır Haritası](https://orhancinici.github.io/calismalar/misir-haritasi.html): https://orhancinici.github.io/misirharita/. Fâtımîler döneminden yirmi yerleşim, camiler, güzergâhlar ve mesafeler. EN: Interactive map of Fatimid Egypt.
+- [Râvî](https://orhancinici.github.io/calismalar/ravi.html): https://hadisdersleri.tr. Üniversite dersleri için kaynak temelli eğitim platformu. EN: Source-based learning platform for university courses.
